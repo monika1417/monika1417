@@ -2,7 +2,7 @@
 
 🎓 MCA Graduate (2026)
 
-💻 Software Engineer passionate about Backend Development, Full Stack Development, AI, and Open Source.
+💻 passionate about Backend Development, Full Stack Development, AI, and Open Source.
 
 ---
 
